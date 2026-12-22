@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Mohamed-233/SaveBite/actions/workflows/tests.yml"><img src="https://github.com/Mohamed-233/SaveBite/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/nouranelfeky33-a11y/SaveBite/actions/workflows/tests.yml"><img src="https://github.com/nouranelfeky33-a11y/SaveBite/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
   <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/React_19-20232A?logo=react&logoColor=61DAFB" alt="React 19">
@@ -88,7 +88,7 @@ Restaurants throw away cooked food every night while care homes and charities a 
 ### 1. Get the code
 
 ```bash
-git clone https://github.com/Mohamed-233/SaveBite.git
+git clone https://github.com/nouranelfeky33-a11y/SaveBite.git
 cd SaveBite
 ```
 
@@ -188,7 +188,7 @@ python -m unittest discover -s tests -v   # accounts, permissions, reservations,
 python verify_astar.py                    # 400 A* cases against Dijkstra
 ```
 
-Both run on every push in [GitHub Actions](https://github.com/Mohamed-233/SaveBite/actions/workflows/tests.yml).
+Both run on every push in [GitHub Actions](https://github.com/nouranelfeky33-a11y/SaveBite/actions/workflows/tests.yml).
 
 ## Deploy online
 
@@ -262,4 +262,4 @@ Street and place data © [OpenStreetMap](https://www.openstreetmap.org/copyright
 
 ## License
 
-[MIT](LICENSE) © Mohamed Ahmed Fawzy
+[MIT](LICENSE) © Nouran Ayman
